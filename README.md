@@ -10,7 +10,7 @@ config/                    snapshot of ~/.config/opencode (sanitized)
   opencode.json            providers (local llama.cpp/vLLM), permissions
   tui.json                 keybinds
   AGENTS.md                global agent rules (wl-copy etc.)
-  skills/                  base, git-commit, pfs-tfs, test-* ...
+  skills/                  base, git-commit, test-* ...
   tools/                   custom tools: rtmate (SSH/tmate)
   agents/                  implement, review-guide
   commands/                /plannotator-* slash command stubs
